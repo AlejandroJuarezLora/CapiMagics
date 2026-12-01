@@ -8,13 +8,29 @@
 .subckt D14_topcell Vin Vin_neg avdd avss vout_1 vout_2 vpost1 vpost2 vpre1 vpre2
 .ends
 
+* Black-box entry subcircuit for io_secondary_ESD abstract view
+.subckt io_secondary_ESD ToGate ToPad AVDD AVSS
+.ends
+
 * Black-box entry subcircuit for avss_conn abstract view
 .subckt avss_conn avss
 .ends
 
-.subckt D14 Vin Vin_neg avdd avss vout_1 vout_2 vpost1 vpost2 vpre1 vpre2
+.subckt D14 Vin Vin_neg avdd avss dummy_1 dummy_2 vout_1 vout_2 vpost1 vpost2 vpre1
++ vpre2
 Xu_avdd_conn avdd avdd_conn
-XD14_topcell_u Vin Vin_neg avdd avss vout_1 vout_2 vpost1 vpost2 vpre1 vpre2 D14_topcell
+XD14_topcell_u u_esd_Vin/ToGate u_esd_Vin_neg/ToGate avdd avss u_esd_vout_1/ToGate
++ u_esd_vout_2/ToGate u_esd_vpost1/ToGate u_esd_dummy_1/ToGate u_esd_vpre1/ToGate
++ u_esd_vpre2/ToGate D14_topcell
+Xu_esd_vpre1 u_esd_vpre1/ToGate vpre1 avdd avss io_secondary_ESD
+Xu_esd_vpre2 u_esd_vpre2/ToGate vpre2 avdd avss io_secondary_ESD
+Xu_esd_Vin_neg u_esd_Vin_neg/ToGate Vin_neg avdd avss io_secondary_ESD
+Xu_esd_vpost1 u_esd_vpost1/ToGate vpost1 avdd avss io_secondary_ESD
+Xu_esd_Vin u_esd_Vin/ToGate Vin avdd avss io_secondary_ESD
 Xu_avss_conn avss avss_conn
+Xu_esd_dummy_1 u_esd_dummy_1/ToGate dummy_1 avdd avss io_secondary_ESD
+Xu_esd_vout_1 u_esd_vout_1/ToGate vout_1 avdd avss io_secondary_ESD
+Xu_esd_dummy_2 u_esd_dummy_2/ToGate dummy_2 avdd avss io_secondary_ESD
+Xu_esd_vout_2 u_esd_vout_2/ToGate vout_2 avdd avss io_secondary_ESD
 .ends
 

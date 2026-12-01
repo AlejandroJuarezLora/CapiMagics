@@ -11,6 +11,8 @@ module D14(
   inout vpre1,
   inout vpre2,
   inout vpost1,
-  inout vpost2
+  inout vpost2,
+  inout dummy_1,
+  inout dummy_2
 );
 endmodule

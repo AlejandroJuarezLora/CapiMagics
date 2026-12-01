@@ -30,35 +30,43 @@ library (D14) {
     is_macro_cell : true;
     pin("Vin") {
       direction : inout;
-      capacitance : 0.1285;
+      capacitance : 0.0730;
     }
     pin("Vin_neg") {
       direction : inout;
-      capacitance : 0.1084;
+      capacitance : 0.0730;
+    }
+    pin("dummy_1") {
+      direction : inout;
+      capacitance : 0.0730;
+    }
+    pin("dummy_2") {
+      direction : inout;
+      capacitance : 0.0730;
     }
     pin("vout_1") {
       direction : inout;
-      capacitance : 0.1619;
+      capacitance : 0.0730;
     }
     pin("vout_2") {
       direction : inout;
-      capacitance : 0.1573;
+      capacitance : 0.0730;
     }
     pin("vpost1") {
       direction : inout;
-      capacitance : 0.1545;
+      capacitance : 0.0730;
     }
     pin("vpost2") {
       direction : inout;
-      capacitance : 0.1785;
+      capacitance : 0.0000;
     }
     pin("vpre1") {
       direction : inout;
-      capacitance : 0.1114;
+      capacitance : 0.0730;
     }
     pin("vpre2") {
       direction : inout;
-      capacitance : 0.1087;
+      capacitance : 0.0730;
     }
   }
 

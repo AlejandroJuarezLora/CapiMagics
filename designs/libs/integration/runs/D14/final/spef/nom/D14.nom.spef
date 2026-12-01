@@ -1,6 +1,6 @@
 *SPEF "ieee 1481-1999"
 *DESIGN "D14"
-*DATE "20:12:14 Friday November 20, 2026"
+*DATE "21:38:01 Tuesday December 01, 2026"
 *VENDOR "The OpenROAD Project"
 *PROGRAM "OpenROAD"
 *VERSION "26Q1-1024-gdcf36133a"
@@ -16,19 +16,40 @@
 *NAME_MAP
 *1 Vin
 *2 Vin_neg
-*5 vout_1
-*6 vout_2
-*7 vpost1
-*8 vpost2
-*9 vpre1
-*10 vpre2
-*11 D14_topcell_u
-*12 u_avdd_conn
-*13 u_avss_conn
+*5 dummy_1
+*6 dummy_2
+*7 vout_1
+*8 vout_2
+*9 vpost1
+*10 vpost2
+*11 vpre1
+*12 vpre2
+*13 Vin_neg_protected
+*14 Vin_protected
+*15 vout_1_protected
+*16 vout_2_protected
+*17 vpost1_protected
+*18 vpost2_protected
+*19 vpre1_protected
+*20 vpre2_protected
+*21 D14_topcell_u
+*22 u_avdd_conn
+*23 u_avss_conn
+*24 u_esd_Vin
+*25 u_esd_Vin_neg
+*26 u_esd_dummy_1
+*27 u_esd_dummy_2
+*28 u_esd_vout_1
+*29 u_esd_vout_2
+*30 u_esd_vpost1
+*31 u_esd_vpre1
+*32 u_esd_vpre2
 
 *PORTS
 Vin I
 Vin_neg I
+dummy_1 I
+dummy_2 I
 vout_1 I
 vout_2 I
 vpost1 I
@@ -36,144 +57,221 @@ vpost2 I
 vpre1 I
 vpre2 I
 
-*D_NET *1 0.01519
+*D_NET *1 5.27576e-05
 *CONN
 *P Vin I
-*I *11:Vin I *D D14_topcell
+*I *24:ToPad I *D io_secondary_ESD
 *CAP
-1 Vin 0.00252558
-2 *11:Vin 0.00486965
-3 *1:12 0.00739523
-4 *1:12 *7:24 0.000399507
+1 Vin 2.63788e-05
+2 *24:ToPad 2.63788e-05
 *RES
-1 Vin *1:12 23.895 
-2 *1:12 *11:Vin 38.2114 
+1 Vin *24:ToPad 0.18 
 *END
 
-*D_NET *2 0.0153042
+*D_NET *2 4.59863e-05
 *CONN
 *P Vin_neg I
-*I *11:Vin_neg I *D D14_topcell
+*I *25:ToPad I *D io_secondary_ESD
 *CAP
-1 Vin_neg 0.00079947
-2 *11:Vin_neg 9.63438e-05
-3 *2:10 0.0066402
-4 *2:8 0.00734333
-5 *2:8 *7:24 0.000424873
+1 Vin_neg 2.29932e-05
+2 *25:ToPad 2.29932e-05
 *RES
-1 Vin_neg *2:8 10.665 
-2 *2:8 *2:10 50.85 
-3 *2:10 *11:Vin_neg 0.848571 
+1 Vin_neg *25:ToPad 0.18 
 *END
 
-*D_NET *5 0.0788128
+*D_NET *5 9.19726e-05
+*CONN
+*P dummy_1 I
+*I *26:ToPad I *D io_secondary_ESD
+*CAP
+1 dummy_1 4.59863e-05
+2 *26:ToPad 4.59863e-05
+*RES
+1 dummy_1 *26:ToPad 0.36 
+*END
+
+*D_NET *6 9.19726e-05
+*CONN
+*P dummy_2 I
+*I *27:ToPad I *D io_secondary_ESD
+*CAP
+1 dummy_2 4.59863e-05
+2 *27:ToPad 4.59863e-05
+*RES
+1 dummy_2 *27:ToPad 0.36 
+*END
+
+*D_NET *7 9.19726e-05
 *CONN
 *P vout_1 I
-*I *11:vout_1 O *D D14_topcell
+*I *28:ToPad I *D io_secondary_ESD
 *CAP
-1 vout_1 0.00680243
-2 *11:vout_1 0.000101673
-3 *5:20 0.00680243
-4 *5:18 0.016456
-5 *5:16 0.016456
-6 *5:14 0.0102836
-7 *5:12 0.0103853
-8 *5:14 *6:14 0.0115253
+1 vout_1 4.59863e-05
+2 *28:ToPad 4.59863e-05
 *RES
-1 *11:vout_1 *5:12 5.34857 
-2 *5:12 *5:14 94.59 
-3 *5:14 *5:16 4.5 
-4 *5:16 *5:18 132.39 
-5 *5:18 *5:20 4.5 
-6 *5:20 vout_1 52.605 
+1 vout_1 *28:ToPad 0.36 
 *END
 
-*D_NET *6 0.0547349
+*D_NET *8 9.19726e-05
 *CONN
 *P vout_2 I
-*I *11:vout_2 O *D D14_topcell
+*I *29:ToPad I *D io_secondary_ESD
 *CAP
-1 vout_2 0.00716327
-2 *11:vout_2 0.00201741
-3 *6:18 0.00716327
-4 *6:16 0.0124241
-5 *6:14 0.0144415
-6 *5:14 *6:14 0.0115253
+1 vout_2 4.59863e-05
+2 *29:ToPad 4.59863e-05
 *RES
-1 *11:vout_2 *6:14 39.1757 
-2 *6:14 *6:16 100.17 
-3 *6:16 *6:18 4.5 
-4 *6:18 vout_2 55.305 
+1 vout_2 *29:ToPad 0.36 
 *END
 
-*D_NET *7 0.0612769
+*D_NET *9 4.59863e-05
 *CONN
 *P vpost1 I
-*I *11:vpost1 O *D D14_topcell
+*I *30:ToPad I *D io_secondary_ESD
 *CAP
-1 vpost1 2.87414e-05
-2 *11:vpost1 0.000292321
-3 *7:24 0.0185994
-4 *7:22 0.0198827
-5 *7:12 0.008451
-6 *7:10 0.00743129
-7 *7:12 *8:10 0.00456516
-8 *7:24 vpre1 0.000513652
-9 *7:24 vpre2 0.000688225
-10 *1:12 *7:24 0.000399507
-11 *2:8 *7:24 0.000424873
+1 vpost1 2.29932e-05
+2 *30:ToPad 2.29932e-05
 *RES
-1 *11:vpost1 *7:10 6.57 
-2 *7:10 *7:12 73.71 
-3 *7:12 *7:22 17.9874 
-4 *7:22 *7:24 150.991 
-5 *7:24 vpost1 9.225 
+1 vpost1 *30:ToPad 0.18 
 *END
 
-*D_NET *8 0.0786934
-*CONN
-*P vpost2 I
-*I *11:vpost2 O *D D14_topcell
-*CAP
-1 vpost2 0.0232238
-2 *11:vpost2 9.32522e-05
-3 *8:12 0.0232238
-4 *8:10 0.0137471
-5 *8:8 0.0138404
-6 *7:12 *8:10 0.00456516
-*RES
-1 *11:vpost2 *8:8 5.13643 
-2 *8:8 *8:10 128.514 
-3 *8:10 *8:12 4.5 
-4 *8:12 vpost2 178.785 
-*END
-
-*D_NET *9 0.01579
+*D_NET *11 4.59863e-05
 *CONN
 *P vpre1 I
-*I *11:vpre1 O *D D14_topcell
+*I *31:ToPad I *D io_secondary_ESD
 *CAP
-1 vpre1 0.00273618
-2 *11:vpre1 0.00490202
-3 *9:12 0.0076382
-4 *7:24 vpre1 0.000513652
+1 vpre1 2.29932e-05
+2 *31:ToPad 2.29932e-05
 *RES
-1 *11:vpre1 *9:12 38.4814 
-2 *9:12 vpre1 25.245 
+1 vpre1 *31:ToPad 0.18 
 *END
 
-*D_NET *10 0.0160381
+*D_NET *12 4.59863e-05
 *CONN
 *P vpre2 I
-*I *11:vpre2 O *D D14_topcell
+*I *32:ToPad I *D io_secondary_ESD
 *CAP
-1 vpre2 0.00100641
-2 *11:vpre2 9.63438e-05
-3 *10:10 0.00757861
-4 *10:8 0.00666854
-5 *7:24 vpre2 0.000688225
+1 vpre2 2.29932e-05
+2 *32:ToPad 2.29932e-05
 *RES
-1 *11:vpre2 *10:8 0.848571 
-2 *10:8 *10:10 51.03 
-3 *10:10 vpre2 12.285 
+1 vpre2 *32:ToPad 0.18 
+*END
+
+*D_NET *13 0.00930922
+*CONN
+*I *21:Vin_neg I *D D14_topcell
+*I *25:ToGate I *D io_secondary_ESD
+*CAP
+1 *21:Vin_neg 0.00465461
+2 *25:ToGate 0.00465461
+*RES
+1 *25:ToGate *21:Vin_neg 44.1964 
+*END
+
+*D_NET *14 0.00981635
+*CONN
+*I *21:Vin I *D D14_topcell
+*I *24:ToGate I *D io_secondary_ESD
+*CAP
+1 *21:Vin 0.00490818
+2 *24:ToGate 0.00490818
+*RES
+1 *24:ToGate *21:Vin 43.1164 
+*END
+
+*D_NET *15 0.0612325
+*CONN
+*I *28:ToGate I *D io_secondary_ESD
+*I *21:vout_1 O *D D14_topcell
+*CAP
+1 *28:ToGate 0.000544449
+2 *21:vout_1 0.00021944
+3 *15:18 0.0167721
+4 *15:16 0.0162276
+5 *15:14 0.0124428
+6 *15:12 0.0126622
+7 *15:14 *16:12 0.00236397
+*RES
+1 *21:vout_1 *15:12 6.17143 
+2 *15:12 *15:14 113.67 
+3 *15:14 *15:16 4.5 
+4 *15:16 *15:18 130.77 
+5 *15:18 *28:ToGate 13.59 
+*END
+
+*D_NET *16 0.0421785
+*CONN
+*I *29:ToGate I *D io_secondary_ESD
+*I *21:vout_2 O *D D14_topcell
+*CAP
+1 *29:ToGate 0.00333279
+2 *21:vout_2 0.00249692
+3 *16:14 0.0162282
+4 *16:12 0.0153924
+5 *16:12 *18:14 0.00236424
+6 *15:14 *16:12 0.00236397
+*RES
+1 *21:vout_2 *16:12 38.9057 
+2 *16:12 *16:14 97.47 
+3 *16:14 *29:ToGate 35.19 
+*END
+
+*D_NET *17 0.0553461
+*CONN
+*I *30:ToGate I *D io_secondary_ESD
+*I *21:vpost1 O *D D14_topcell
+*CAP
+1 *30:ToGate 0.00105448
+2 *21:vpost1 9.32522e-05
+3 *17:14 0.0216544
+4 *17:12 0.0205999
+5 *17:10 0.00592535
+6 *17:8 0.0060186
+*RES
+1 *21:vpost1 *17:8 5.13643 
+2 *17:8 *17:10 47.8736 
+3 *17:10 *17:12 4.5 
+4 *17:12 *17:14 156.33 
+5 *17:14 *30:ToGate 11.565 
+*END
+
+*D_NET *18 0.0656791
+*CONN
+*I *26:ToGate I *D io_secondary_ESD
+*I *21:vpost2 O *D D14_topcell
+*CAP
+1 *26:ToGate 0.00417455
+2 *21:vpost2 0.00413779
+3 *18:18 0.012008
+4 *18:16 0.00783343
+5 *18:14 0.0155117
+6 *18:12 0.0196495
+7 *16:12 *18:14 0.00236424
+*RES
+1 *21:vpost2 *18:12 43.1614 
+2 *18:12 *18:14 120.87 
+3 *18:14 *18:16 4.5 
+4 *18:16 *18:18 65.07 
+5 *18:18 *26:ToGate 38.205 
+*END
+
+*D_NET *19 0.0126286
+*CONN
+*I *31:ToGate I *D io_secondary_ESD
+*I *21:vpre1 O *D D14_topcell
+*CAP
+1 *31:ToGate 0.00631432
+2 *21:vpre1 0.00631432
+*RES
+1 *21:vpre1 *31:ToGate 45.6364 
+*END
+
+*D_NET *20 0.0103161
+*CONN
+*I *32:ToGate I *D io_secondary_ESD
+*I *21:vpre2 O *D D14_topcell
+*CAP
+1 *32:ToGate 0.00515804
+2 *21:vpre2 0.00515804
+*RES
+1 *21:vpre2 *32:ToGate 45.6364 
 *END

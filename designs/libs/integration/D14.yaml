@@ -11,6 +11,7 @@ VERILOG_FILES:
   - dir::D14.v
   - dir::connectors/avss_conn.v
   - dir::connectors/avdd_conn.v
+  - dir::connectors/io_secondary_ESD.v
 
 
 
@@ -21,7 +22,7 @@ CORE_AREA: [0, 0, 605, 605]   # no core ring: the grid reaches the DEF power pin
 # D14_D.route.def = D14_D.def (official, unchanged) with each 8-stripe signal pin merged
 # into one rectangle over the same stripes: OpenROAD routing rejects multi-shape pins
 # (DRT-0302). The routed GDS still covers every official stripe.
-FP_DEF_TEMPLATE: dir::D14_D.route.def
+FP_DEF_TEMPLATE: dir::D14_D_V2.def
 FP_TEMPLATE_COPY_POWER_PINS: true
 # LibreLane 3.0.2 strict mode always fails on avdd/avss when copying power pins.
 FP_TEMPLATE_MATCH_MODE: permissive
@@ -56,8 +57,8 @@ PDN_VWIDTH: 2
 PDN_HWIDTH: 2
 PDN_VSPACING: 2
 PDN_HSPACING: 2
-PDN_VPITCH: 60
-PDN_HPITCH: 60
+PDN_VPITCH: 30
+PDN_HPITCH: 30
 # avdd straps at x = 10 + 60k, avss at x = 14 + 60k: x = 14 crosses avss_conn
 # (x 0..30) and x = 370 crosses avdd_conn (x 331..404). Keep these values.
 PDN_CORE_RING: false
@@ -68,9 +69,12 @@ PDN_CORE_RING_HSPACING: 1.5
 PDN_VOFFSET: 10 
 PDN_HOFFSET: 10
 
-SYNTH_KEEP_HIERARCHY_MODULES: [avss_conn, avdd_conn]
+SYNTH_KEEP_HIERARCHY_MODULES: 
+   - avss_conn
+   - avdd_conn
+   - io_secondary_ESD
 # The bridges are tied to avss/avdd in pdn_cfg.tcl, not in RTL (on purpose).
-IGNORE_DISCONNECTED_MODULES: [avss_conn, avdd_conn]
+IGNORE_DISCONNECTED_MODULES: [avss_conn, avdd_conn, io_secondary_ESD]
 FP_MACRO_HORIZONTAL_HALO: 5
 FP_MACRO_VERTICAL_HALO: 5
   # - stdp_4x2
@@ -155,12 +159,61 @@ MACROS:
     lef: [dir::connectors/avdd_conn.lef]
     instances:
       u_avdd_conn:
-        location: [330.96, 575.12]
+        location: [530.96, 575.12]
         orientation: N
+        
+  io_secondary_ESD:
+    gds: [dir::connectors/io_secondary_ESD.gds]
+    lef: [dir::connectors/io_secondary_ESD.lef]
+    instances:
+      u_esd_dummy_1:
+        location: [320.150, 513.275]
+        orientation: S
+        
+      u_esd_dummy_2:
+        location: [420.150, 513.275]
+        orientation: S  
+             
+      u_esd_vout_2:
+        location: [220.150, 513.275]
+        orientation: S  
+      
+      u_esd_vout_1:
+        location: [120.150, 513.275]
+        orientation: S  
+        
+      u_esd_Vin:
+        location: [0.995, 90.150]
+        orientation: E
+
+      u_esd_Vin_neg:
+        location: [0.995, 190.150]
+        orientation: E
+
+      u_esd_vpre1:
+        location: [0.995, 290.150]
+        orientation: E
+
+      u_esd_vpre2:
+        location: [0.995, 390.150]
+        orientation: E
+
+      u_esd_vpost1:
+        location: [0.995, 490.150]
+        orientation: E 
+        
+        
 PDN_MACRO_CONNECTIONS:
   - "D14_topcell_u avdd avss avdd avss"   # last two = pin names inside D14_topcell
-
-
+  - "u_esd_dummy_1 avdd avss AVDD AVSS"
+  - "u_esd_dummy_2 avdd avss AVDD AVSS"
+  - "u_esd_vout_2 avdd avss AVDD AVSS"
+  - "u_esd_vout_1 avdd avss AVDD AVSS"
+  - "u_esd_Vin avdd avss AVDD AVSS"
+  - "u_esd_Vin_neg avdd avss AVDD AVSS"
+  - "u_esd_vpre1 avdd avss AVDD AVSS"
+  - "u_esd_vpre2 avdd avss AVDD AVSS"
+  - "u_esd_vpost1 avdd avss AVDD AVSS"
 
 # --- Blackbox & Analog Optimization (Valid LibreLane Flags) ---
 PL_TIMING_DRIVEN: false            # Disables OpenROAD timing-driven placement

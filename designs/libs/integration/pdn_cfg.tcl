@@ -211,3 +211,46 @@ foreach {gname cellname first} {macro_avdd avdd_conn POWER macro_avss avss_conn 
     define_pdn_grid -macro -name $gname -cells $cellname -starts_with $first -halo "0 0" -obstructions "Metal2 Metal3"
     add_pdn_connect -grid $gname -layers "Metal3 $::env(PDN_VERTICAL_LAYER)"
 }
+
+# --- Secondary ESD protection ---
+
+define_pdn_grid \
+    -macro \
+    -name macro_esd \
+    -cells io_secondary_ESD \
+    -starts_with POWER \
+    -halo "0 0" \
+    -obstructions "Metal2 Metal3"
+
+# Generate vertical Metal4 stripes
+add_pdn_stripe \
+    -grid macro_esd \
+    -layer $::env(PDN_VERTICAL_LAYER) \
+    -width 2 \
+    -pitch 20 \
+    -spacing 2 \
+    -offset 10 \
+    -starts_with POWER
+
+# Metal2 to Metal4
+add_pdn_connect \
+    -grid macro_esd \
+    -layers "Metal2 $::env(PDN_VERTICAL_LAYER)"
+
+# Metal2 to Metal5
+add_pdn_connect \
+    -grid macro_esd \
+    -layers "Metal2 $::env(PDN_HORIZONTAL_LAYER)"
+
+# Metal4 to Metal5
+add_pdn_connect \
+    -grid macro_esd \
+    -layers "$::env(PDN_VERTICAL_LAYER) $::env(PDN_HORIZONTAL_LAYER)"
+
+#add_pdn_connect \
+#    -grid macro_esd \
+#    -layers "Metal2 $::env(PDN_VERTICAL_LAYER)"
+
+#add_pdn_connect \
+#    -grid macro_esd \
+#    -layers "Metal2 $::env(PDN_HORIZONTAL_LAYER)"
