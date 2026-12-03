@@ -1,0 +1,2204 @@
+
+Circuit 1 cell nfet_03v3 and Circuit 2 cell nfet_03v3 are black boxes.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3                       |Circuit 2: nfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3 and nfet_03v3 are equivalent.
+
+Circuit 1 cell pfet_03v3 and Circuit 2 cell pfet_03v3 are black boxes.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3                       |Circuit 2: pfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3 and pfet_03v3 are equivalent.
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0_m4m5_noshield are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0_m4m5_noshield       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0_m4m5_noshield are equivalent.
+
+Subcircuit summary:
+Circuit 1: nfet_03v3_CTT5VY                |Circuit 2: nfet_03v3_CTT5VY                
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3_CTT5VY                |Circuit 2: nfet_03v3_CTT5VY                
+-------------------------------------------|-------------------------------------------
+a_n100_n592#                               |a_n100_n592#                               
+a_n188_n500#                               |a_n188_n500#                               
+a_100_n500#                                |a_100_n500#                                
+a_n326_n686#                               |a_n326_n686#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3_CTT5VY and nfet_03v3_CTT5VY are equivalent.
+
+Subcircuit summary:
+Circuit 1: pfet_03v3_5MDBD5                |Circuit 2: pfet_03v3_5MDBD5                
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3_5MDBD5                |Circuit 2: pfet_03v3_5MDBD5                
+-------------------------------------------|-------------------------------------------
+a_n100_n992#                               |a_n100_n992#                               
+a_n188_n900#                               |a_n188_n900#                               
+a_100_n900#                                |a_100_n900#                                
+w_n350_n1110#                              |w_n350_n1110#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3_5MDBD5 and pfet_03v3_5MDBD5 are equivalent.
+
+Subcircuit summary:
+Circuit 1: nfet_03v3_JWTLTL                |Circuit 2: nfet_03v3_JWTLTL                
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3_JWTLTL                |Circuit 2: nfet_03v3_JWTLTL                
+-------------------------------------------|-------------------------------------------
+a_n100_n892#                               |a_n100_n892#                               
+a_n188_n800#                               |a_n188_n800#                               
+a_100_n800#                                |a_100_n800#                                
+a_n326_n986#                               |a_n326_n986#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3_JWTLTL and nfet_03v3_JWTLTL are equivalent.
+
+Subcircuit summary:
+Circuit 1: pfet_03v3_U949MW                |Circuit 2: pfet_03v3_U949MW                
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (6)                              |pfet_03v3 (6)                              
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3_U949MW                |Circuit 2: pfet_03v3_U949MW                
+-------------------------------------------|-------------------------------------------
+w_n1110_n690#                              |w_n1110_n690#                              
+a_660_n572#                                |a_660_n572#                                
+a_n860_n572#                               |a_n860_n572#                               
+a_860_n480#                                |a_860_n480#                                
+a_n948_n480#                               |a_n948_n480#                               
+a_n556_n572#                               |a_n556_n572#                               
+a_356_n572#                                |a_356_n572#                                
+a_52_n572#                                 |a_52_n572#                                 
+a_n252_n572#                               |a_n252_n572#                               
+a_n52_n480#                                |a_n52_n480#                                
+a_252_n480#                                |a_252_n480#                                
+a_n356_n480#                               |a_n356_n480#                               
+a_556_n480#                                |a_556_n480#                                
+a_n660_n480#                               |a_n660_n480#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3_U949MW and pfet_03v3_U949MW are equivalent.
+
+Subcircuit summary:
+Circuit 1: nfet_03v3_HVW9XU                |Circuit 2: nfet_03v3_HVW9XU                
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3_HVW9XU                |Circuit 2: nfet_03v3_HVW9XU                
+-------------------------------------------|-------------------------------------------
+a_n100_n792#                               |a_n100_n792#                               
+a_n188_n700#                               |a_n188_n700#                               
+a_100_n700#                                |a_100_n700#                                
+a_n326_n886#                               |a_n326_n886#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3_HVW9XU and nfet_03v3_HVW9XU are equivalent.
+
+Subcircuit summary:
+Circuit 1: cap_mim_2p0fF_LVJL5F            |Circuit 2: cap_mim_2p0fF_LVJL5F            
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (1)              |cap_mim_2f0_m4m5_noshield (1)              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2p0fF_LVJL5F            |Circuit 2: cap_mim_2p0fF_LVJL5F            
+-------------------------------------------|-------------------------------------------
+m4_n3120_n3000#                            |m4_n3120_n3000#                            
+m4_n3240_n3120#                            |m4_n3240_n3120#                            
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2p0fF_LVJL5F and cap_mim_2p0fF_LVJL5F are equivalent.
+
+Subcircuit summary:
+Circuit 1: pfet_03v3_9TRV9F                |Circuit 2: pfet_03v3_9TRV9F                
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3_9TRV9F                |Circuit 2: pfet_03v3_9TRV9F                
+-------------------------------------------|-------------------------------------------
+a_n100_n192#                               |a_n100_n192#                               
+a_n188_n100#                               |a_n188_n100#                               
+a_100_n100#                                |a_100_n100#                                
+w_n350_n310#                               |w_n350_n310#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3_9TRV9F and pfet_03v3_9TRV9F are equivalent.
+
+Cell M1[[0]] (0) disconnected node: a_n178_n131#
+Cell M1[[0]] (0) disconnected node: a_n50_n339#
+Cell M1[[0]] (0) disconnected node: w_n444_n560#
+Cell M1[[0]] (0) disconnected node: a_28_n131#
+Subcircuit summary:
+Circuit 1: M1[[0]]                         |Circuit 2: M1                              
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_500_n131# connections are no connects (1)
+    Circuit2 instance pfet_03v3:0 pin a_n620_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_n500_n339# connections are no connects (1)
+    Circuit2 instance pfet_03v3:0 pin a_n500_n339# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_n620_n131# connections are no connects (1)
+    Circuit2 instance pfet_03v3:0 pin a_500_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin w_n886_n560# connections are no connects (1)
+    Circuit2 instance pfet_03v3:0 pin w_n886_n560# connections are tied together (0)
+
+Subcircuit pins:
+Circuit 1: M1[[0]]                         |Circuit 2: M1                              
+-------------------------------------------|-------------------------------------------
+(no pin, node is a_500_n131#)              |a_500_n131#                                
+(no pin, node is a_n500_n339#)             |a_n500_n339#                               
+(no pin, node is w_n886_n560#)             |w_n886_n560#                               
+(no pin, node is a_n620_n131#)             |a_n620_n131#                               
+a_n178_n131#                               |(no matching pin)                          
+a_n50_n339#                                |(no matching pin)                          
+w_n444_n560#                               |(no matching pin)                          
+a_28_n131#                                 |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists for M1[[0]] and M1 altered to match.
+Device classes M1[[0]] and M1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m8                              |Circuit 2: m8                              
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m8                              |Circuit 2: m8                              
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+a_n388_n504#                               |a_n388_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m8 and m8 are equivalent.
+
+Subcircuit summary:
+Circuit 1: cap                             |Circuit 2: cap                             
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (1)              |cap_mim_2f0_m4m5_noshield (1)              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cap                             |Circuit 2: cap                             
+-------------------------------------------|-------------------------------------------
+m4_n2800_n500#                             |m4_n2800_n500#                             
+m4_n2920_n620#                             |m4_n2920_n620#                             
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap and cap are equivalent.
+
+Subcircuit summary:
+Circuit 1: m4                              |Circuit 2: m4                              
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m4                              |Circuit 2: m4                              
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+a_n388_n504#                               |a_n388_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m4 and m4 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m2                              |Circuit 2: m2                              
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m2                              |Circuit 2: m2                              
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+a_n388_n504#                               |a_n388_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m2 and m2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m7                              |Circuit 2: m7                              
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m7                              |Circuit 2: m7                              
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+w_n444_n560#                               |w_n444_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m7 and m7 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m5                              |Circuit 2: m5                              
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m5                              |Circuit 2: m5                              
+-------------------------------------------|-------------------------------------------
+a_n5000_n519#                              |a_n5000_n519#                              
+a_n5120_n311#                              |a_n5120_n311#                              
+a_5000_n311#                               |a_5000_n311#                               
+a_n5330_n683#                              |a_n5330_n683#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m5 and m5 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m3                              |Circuit 2: m3                              
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m3                              |Circuit 2: m3                              
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+w_n444_n560#                               |w_n444_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m3 and m3 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m2$1                            |Circuit 2: m2$1                            
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m2$1                            |Circuit 2: m2$1                            
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+a_n388_n504#                               |a_n388_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m2$1 and m2$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m5$1                            |Circuit 2: m5$1                            
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m5$1                            |Circuit 2: m5$1                            
+-------------------------------------------|-------------------------------------------
+a_n5000_n519#                              |a_n5000_n519#                              
+a_n5120_n311#                              |a_n5120_n311#                              
+a_5000_n311#                               |a_5000_n311#                               
+a_n5330_n683#                              |a_n5330_n683#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m5$1 and m5$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: cap$1                           |Circuit 2: cap$1                           
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (1)              |cap_mim_2f0_m4m5_noshield (1)              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cap$1                           |Circuit 2: cap$1                           
+-------------------------------------------|-------------------------------------------
+m4_n2800_n500#                             |m4_n2800_n500#                             
+m4_n2920_n620#                             |m4_n2920_n620#                             
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap$1 and cap$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m8$1                            |Circuit 2: m8$1                            
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m8$1                            |Circuit 2: m8$1                            
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+a_n388_n504#                               |a_n388_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m8$1 and m8$1 are equivalent.
+
+Cell M1$1[[0]] (0) disconnected node: a_n178_n131#
+Cell M1$1[[0]] (0) disconnected node: w_n444_n560#
+Cell M1$1[[0]] (0) disconnected node: a_n50_n339#
+Cell M1$1[[0]] (0) disconnected node: a_28_n131#
+Cell M1$1[[0]] (0) disconnected node: VSUBS
+Subcircuit summary:
+Circuit 1: M1$1[[0]]                       |Circuit 2: M1$1                            
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_500_n131# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_n620_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n500_n339# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_n500_n339# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n620_n131# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_500_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n830_n504# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_n830_n504# connections are tied together (0)
+
+Subcircuit pins:
+Circuit 1: M1$1[[0]]                       |Circuit 2: M1$1                            
+-------------------------------------------|-------------------------------------------
+(no pin, node is a_500_n131#)              |a_500_n131#                                
+(no pin, node is a_n830_n504#)             |a_n830_n504#                               
+(no pin, node is a_n500_n339#)             |a_n500_n339#                               
+(no pin, node is a_n620_n131#)             |a_n620_n131#                               
+a_n178_n131#                               |(no matching pin)                          
+w_n444_n560#                               |(no matching pin)                          
+a_n50_n339#                                |(no matching pin)                          
+a_28_n131#                                 |(no matching pin)                          
+VSUBS                                      |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists for M1$1[[0]] and M1$1 altered to match.
+Device classes M1$1[[0]] and M1$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m4$1                            |Circuit 2: m4$1                            
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m4$1                            |Circuit 2: m4$1                            
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+a_n388_n504#                               |a_n388_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m4$1 and m4$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m7$1                            |Circuit 2: m7$1                            
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m7$1                            |Circuit 2: m7$1                            
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+w_n444_n560#                               |w_n444_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m7$1 and m7$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: m3$1                            |Circuit 2: m3$1                            
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: m3$1                            |Circuit 2: m3$1                            
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+w_n444_n560#                               |w_n444_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes m3$1 and m3$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: M1                              |Circuit 2: M1                              
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: M1                              |Circuit 2: M1                              
+-------------------------------------------|-------------------------------------------
+a_n500_n339#                               |a_n500_n339#                               
+a_n620_n131#                               |a_n620_n131#                               
+a_500_n131#                                |a_500_n131#                                
+w_n886_n560#                               |w_n886_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes M1 and M1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: M1$1                            |Circuit 2: M1$1                            
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: M1$1                            |Circuit 2: M1$1                            
+-------------------------------------------|-------------------------------------------
+a_n500_n339#                               |a_n500_n339#                               
+a_n620_n131#                               |a_n620_n131#                               
+a_500_n131#                                |a_500_n131#                                
+a_n830_n504#                               |a_n830_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes M1$1 and M1$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: M0                              |Circuit 2: M0                              
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: M0                              |Circuit 2: M0                              
+-------------------------------------------|-------------------------------------------
+a_n500_n339#                               |a_n500_n339#                               
+a_n620_n131#                               |a_n620_n131#                               
+a_500_n131#                                |a_500_n131#                                
+w_n886_n560#                               |w_n886_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes M0 and M0 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm5                             |Circuit 2: xm5                             
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm5                             |Circuit 2: xm5                             
+-------------------------------------------|-------------------------------------------
+a_n1500_n339#                              |a_n1500_n339#                              
+a_n1620_n131#                              |a_n1620_n131#                              
+a_1500_n131#                               |a_1500_n131#                               
+w_n1886_n560#                              |w_n1886_n560#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm5 and xm5 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm3                             |Circuit 2: xm3                             
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm3                             |Circuit 2: xm3                             
+-------------------------------------------|-------------------------------------------
+a_n63_n339#                                |a_n63_n339#                                
+a_n183_n131#                               |a_n183_n131#                               
+a_63_n131#                                 |a_63_n131#                                 
+a_n393_n504#                               |a_n393_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm3 and xm3 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm1                             |Circuit 2: xm1                             
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm1                             |Circuit 2: xm1                             
+-------------------------------------------|-------------------------------------------
+a_n63_n339#                                |a_n63_n339#                                
+a_n183_n131#                               |a_n183_n131#                               
+a_63_n131#                                 |a_63_n131#                                 
+w_n449_n560#                               |w_n449_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm1 and xm1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xmcm_chain_4                    |Circuit 2: xmcm_chain_4                    
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xmcm_chain_4                    |Circuit 2: xmcm_chain_4                    
+-------------------------------------------|-------------------------------------------
+a_n1000_n339#                              |a_n1000_n339#                              
+a_n1120_n131#                              |a_n1120_n131#                              
+a_1000_n131#                               |a_1000_n131#                               
+a_n1330_n504#                              |a_n1330_n504#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xmcm_chain_4 and xmcm_chain_4 are equivalent.
+
+Class cpot (0):  Merged 1 parallel devices.
+Class cpot (1):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: cpot                            |Circuit 2: cpot                            
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (2->1)           |cap_mim_2f0_m4m5_noshield (2->1)           
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cpot                            |Circuit 2: cpot                            
+-------------------------------------------|-------------------------------------------
+m4_n500_n500#                              |m4_n500_n500#                              
+m4_n700_n700#                              |m4_n700_n700#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cpot and cpot are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm8                             |Circuit 2: xm8                             
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm8                             |Circuit 2: xm8                             
+-------------------------------------------|-------------------------------------------
+a_n63_n339#                                |a_n63_n339#                                
+a_n183_n131#                               |a_n183_n131#                               
+a_63_n131#                                 |a_63_n131#                                 
+w_n449_n560#                               |w_n449_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm8 and xm8 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xmcm_chain_2                    |Circuit 2: xmcm_chain_2                    
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xmcm_chain_2                    |Circuit 2: xmcm_chain_2                    
+-------------------------------------------|-------------------------------------------
+a_n1000_n339#                              |a_n1000_n339#                              
+a_n1120_n131#                              |a_n1120_n131#                              
+a_1000_n131#                               |a_1000_n131#                               
+a_n1330_n504#                              |a_n1330_n504#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xmcm_chain_2 and xmcm_chain_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm16                            |Circuit 2: xm16                            
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm16                            |Circuit 2: xm16                            
+-------------------------------------------|-------------------------------------------
+a_n280_n1309#                              |a_n280_n1309#                              
+a_n400_n1101#                              |a_n400_n1101#                              
+a_280_n1101#                               |a_280_n1101#                               
+w_n666_n1529#                              |w_n666_n1529#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm16 and xm16 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xmcm_chain_0                    |Circuit 2: xmcm_chain_0                    
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xmcm_chain_0                    |Circuit 2: xmcm_chain_0                    
+-------------------------------------------|-------------------------------------------
+a_n1000_n339#                              |a_n1000_n339#                              
+a_n1120_n131#                              |a_n1120_n131#                              
+a_1000_n131#                               |a_1000_n131#                               
+a_n1330_n504#                              |a_n1330_n504#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xmcm_chain_0 and xmcm_chain_0 are equivalent.
+
+Class cw (0):  Merged 9 parallel devices.
+Class cw (1):  Merged 9 parallel devices.
+Subcircuit summary:
+Circuit 1: cw                              |Circuit 2: cw                              
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (10->1)          |cap_mim_2f0_m4m5_noshield (10->1)          
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cw                              |Circuit 2: cw                              
+-------------------------------------------|-------------------------------------------
+m4_n500_n500#                              |m4_n500_n500#                              
+m4_n700_n700#                              |m4_n700_n700#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cw and cw are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm4                             |Circuit 2: xm4                             
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm4                             |Circuit 2: xm4                             
+-------------------------------------------|-------------------------------------------
+a_n63_n339#                                |a_n63_n339#                                
+a_n183_n131#                               |a_n183_n131#                               
+a_63_n131#                                 |a_63_n131#                                 
+a_n393_n504#                               |a_n393_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm4 and xm4 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm12                            |Circuit 2: xm12                            
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm12                            |Circuit 2: xm12                            
+-------------------------------------------|-------------------------------------------
+a_n63_n339#                                |a_n63_n339#                                
+a_n183_n131#                               |a_n183_n131#                               
+a_63_n131#                                 |a_63_n131#                                 
+a_n393_n504#                               |a_n393_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm12 and xm12 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm2                             |Circuit 2: xm2                             
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm2                             |Circuit 2: xm2                             
+-------------------------------------------|-------------------------------------------
+a_n63_n339#                                |a_n63_n339#                                
+a_n183_n131#                               |a_n183_n131#                               
+a_63_n131#                                 |a_63_n131#                                 
+w_n449_n560#                               |w_n449_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm2 and xm2 are equivalent.
+
+Class cdep (0):  Merged 1 parallel devices.
+Class cdep (1):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: cdep                            |Circuit 2: cdep                            
+-------------------------------------------|-------------------------------------------
+cap_mim_2f0_m4m5_noshield (2->1)           |cap_mim_2f0_m4m5_noshield (2->1)           
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cdep                            |Circuit 2: cdep                            
+-------------------------------------------|-------------------------------------------
+m4_n500_n500#                              |m4_n500_n500#                              
+m4_n700_n700#                              |m4_n700_n700#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cdep and cdep are equivalent.
+
+Subcircuit summary:
+Circuit 1: xmcm_1                          |Circuit 2: xmcm_1                          
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xmcm_1                          |Circuit 2: xmcm_1                          
+-------------------------------------------|-------------------------------------------
+a_n280_n350#                               |a_n280_n350#                               
+a_n400_n141#                               |a_n400_n141#                               
+a_280_n141#                                |a_280_n141#                                
+a_n610_n515#                               |a_n610_n515#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xmcm_1 and xmcm_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm9                             |Circuit 2: xm9                             
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm9                             |Circuit 2: xm9                             
+-------------------------------------------|-------------------------------------------
+a_n63_n339#                                |a_n63_n339#                                
+a_n183_n131#                               |a_n183_n131#                               
+a_63_n131#                                 |a_63_n131#                                 
+a_n393_n504#                               |a_n393_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm9 and xm9 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xmcm_chain_3                    |Circuit 2: xmcm_chain_3                    
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xmcm_chain_3                    |Circuit 2: xmcm_chain_3                    
+-------------------------------------------|-------------------------------------------
+a_n1000_n339#                              |a_n1000_n339#                              
+a_n1120_n131#                              |a_n1120_n131#                              
+a_1000_n131#                               |a_1000_n131#                               
+a_n1330_n504#                              |a_n1330_n504#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xmcm_chain_3 and xmcm_chain_3 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm17                            |Circuit 2: xm17                            
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm17                            |Circuit 2: xm17                            
+-------------------------------------------|-------------------------------------------
+a_n460_n339#                               |a_n460_n339#                               
+a_n580_n131#                               |a_n580_n131#                               
+a_460_n131#                                |a_460_n131#                                
+w_n846_n560#                               |w_n846_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm17 and xm17 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm7                             |Circuit 2: xm7                             
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm7                             |Circuit 2: xm7                             
+-------------------------------------------|-------------------------------------------
+a_n63_n339#                                |a_n63_n339#                                
+a_n183_n131#                               |a_n183_n131#                               
+a_63_n131#                                 |a_63_n131#                                 
+w_n449_n560#                               |w_n449_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm7 and xm7 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xmcm_chain_1                    |Circuit 2: xmcm_chain_1                    
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xmcm_chain_1                    |Circuit 2: xmcm_chain_1                    
+-------------------------------------------|-------------------------------------------
+a_n1000_n339#                              |a_n1000_n339#                              
+a_n1120_n131#                              |a_n1120_n131#                              
+a_1000_n131#                               |a_1000_n131#                               
+a_n1330_n504#                              |a_n1330_n504#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xmcm_chain_1 and xmcm_chain_1 are equivalent.
+
+Cell M1[[0]] (1) disconnected node: a_n178_n131#
+Cell M1[[0]] (1) disconnected node: a_n50_n339#
+Cell M1[[0]] (1) disconnected node: w_n444_n560#
+Cell M1[[0]] (1) disconnected node: a_28_n131#
+Subcircuit summary:
+Circuit 1: M1                              |Circuit 2: M1[[0]]                         
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_500_n131# connections are tied together (0)
+    Circuit2 instance pfet_03v3:0 pin a_n620_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_n500_n339# connections are tied together (0)
+    Circuit2 instance pfet_03v3:0 pin a_n500_n339# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_n620_n131# connections are tied together (0)
+    Circuit2 instance pfet_03v3:0 pin a_500_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin w_n886_n560# connections are tied together (0)
+    Circuit2 instance pfet_03v3:0 pin w_n886_n560# connections are no connects (1)
+
+Subcircuit pins:
+Circuit 1: M1                              |Circuit 2: M1[[0]]                         
+-------------------------------------------|-------------------------------------------
+a_n500_n339#                               |(no pin, node is a_n500_n339#)             
+a_n620_n131#                               |(no pin, node is a_n620_n131#)             
+a_500_n131#                                |(no pin, node is a_500_n131#)              
+w_n886_n560#                               |(no pin, node is w_n886_n560#)             
+(no matching pin)                          |a_n178_n131#                               
+(no matching pin)                          |a_n50_n339#                                
+(no matching pin)                          |w_n444_n560#                               
+(no matching pin)                          |a_28_n131#                                 
+---------------------------------------------------------------------------------------
+Cell pin lists for M1 and M1[[0]] altered to match.
+Device classes M1 and M1[[0]] are equivalent.
+
+Cell M1$1[[0]] (1) disconnected node: a_n178_n131#
+Cell M1$1[[0]] (1) disconnected node: w_n444_n560#
+Cell M1$1[[0]] (1) disconnected node: a_n50_n339#
+Cell M1$1[[0]] (1) disconnected node: a_28_n131#
+Cell M1$1[[0]] (1) disconnected node: VSUBS
+Subcircuit summary:
+Circuit 1: M1$1                            |Circuit 2: M1$1[[0]]                       
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_500_n131# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_n620_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n500_n339# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_n500_n339# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n620_n131# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_500_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n830_n504# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_n830_n504# connections are no connects (1)
+
+Subcircuit pins:
+Circuit 1: M1$1                            |Circuit 2: M1$1[[0]]                       
+-------------------------------------------|-------------------------------------------
+a_n500_n339#                               |(no pin, node is a_n500_n339#)             
+a_n620_n131#                               |(no pin, node is a_n620_n131#)             
+a_500_n131#                                |(no pin, node is a_500_n131#)              
+a_n830_n504#                               |(no pin, node is a_n830_n504#)             
+(no matching pin)                          |a_n178_n131#                               
+(no matching pin)                          |w_n444_n560#                               
+(no matching pin)                          |a_n50_n339#                                
+(no matching pin)                          |a_28_n131#                                 
+(no matching pin)                          |VSUBS                                      
+---------------------------------------------------------------------------------------
+Cell pin lists for M1$1 and M1$1[[0]] altered to match.
+Device classes M1$1 and M1$1[[0]] are equivalent.
+
+Circuit 1 cell ppolyf_u and Circuit 2 cell ppolyf_u are black boxes.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u                        |Circuit 2: ppolyf_u                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u and ppolyf_u are equivalent.
+
+Subcircuit summary:
+Circuit 1: opamp                           |Circuit 2: opamp                           
+-------------------------------------------|-------------------------------------------
+nfet_03v3_CTT5VY (2)                       |nfet_03v3_CTT5VY (2)                       
+pfet_03v3_5MDBD5 (2)                       |pfet_03v3_5MDBD5 (2)                       
+nfet_03v3_JWTLTL (2)                       |nfet_03v3_JWTLTL (2)                       
+pfet_03v3_U949MW (1)                       |pfet_03v3_U949MW (1)                       
+nfet_03v3_HVW9XU (1)                       |nfet_03v3_HVW9XU (1)                       
+cap_mim_2p0fF_LVJL5F (1)                   |cap_mim_2p0fF_LVJL5F (1)                   
+pfet_03v3_9TRV9F (1)                       |pfet_03v3_9TRV9F (1)                       
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: opamp                           |Circuit 2: opamp                           
+-------------------------------------------|-------------------------------------------
+vout                                       |vout                                       
+avdd                                       |avdd                                       
+avss                                       |avss                                       
+vin1                                       |vin1                                       
+vin2                                       |vin2                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes opamp and opamp are equivalent.
+
+Cell m3[[0]] (0) disconnected node: a_n170_n881#
+Cell m3[[0]] (0) disconnected node: a_50_n881#
+Cell m3[[0]] (0) disconnected node: w_n436_n1309#
+Cell m3[[0]] (0) disconnected node: a_n50_n1089#
+Subcircuit summary:
+Circuit 1: m3[[0]]                         |Circuit 2: m3                              
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_28_n131# connections are no connects (1)
+    Circuit2 instance pfet_03v3:0 pin a_n178_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_n50_n339# connections are no connects (1)
+    Circuit2 instance pfet_03v3:0 pin a_n50_n339# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_n178_n131# connections are no connects (1)
+    Circuit2 instance pfet_03v3:0 pin a_28_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin w_n444_n560# connections are no connects (1)
+    Circuit2 instance pfet_03v3:0 pin w_n444_n560# connections are tied together (0)
+
+Subcircuit pins:
+Circuit 1: m3[[0]]                         |Circuit 2: m3                              
+-------------------------------------------|-------------------------------------------
+(no pin, node is a_n178_n131#)             |a_n178_n131#                               
+(no pin, node is a_n50_n339#)              |a_n50_n339#                                
+(no pin, node is w_n444_n560#)             |w_n444_n560#                               
+(no pin, node is a_28_n131#)               |a_28_n131#                                 
+a_n170_n881#                               |(no matching pin)                          
+a_50_n881#                                 |(no matching pin)                          
+w_n436_n1309#                              |(no matching pin)                          
+a_n50_n1089#                               |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists for m3[[0]] and m3 altered to match.
+Device classes m3[[0]] and m3 are equivalent.
+
+Cell m4[[0]] (0) disconnected node: a_n170_n241#
+Cell m4[[0]] (0) disconnected node: a_50_n241#
+Cell m4[[0]] (0) disconnected node: w_n436_n669#
+Cell m4[[0]] (0) disconnected node: a_n50_n449#
+Cell m4[[0]] (0) disconnected node: VSUBS
+Subcircuit summary:
+Circuit 1: m4[[0]]                         |Circuit 2: m4                              
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_28_n131# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_n178_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n50_n339# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_n50_n339# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n178_n131# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_28_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n388_n504# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_n388_n504# connections are tied together (0)
+
+Subcircuit pins:
+Circuit 1: m4[[0]]                         |Circuit 2: m4                              
+-------------------------------------------|-------------------------------------------
+(no pin, node is a_n178_n131#)             |a_n178_n131#                               
+(no pin, node is a_n50_n339#)              |a_n50_n339#                                
+(no pin, node is a_n388_n504#)             |a_n388_n504#                               
+(no pin, node is a_28_n131#)               |a_28_n131#                                 
+a_n170_n241#                               |(no matching pin)                          
+a_50_n241#                                 |(no matching pin)                          
+w_n436_n669#                               |(no matching pin)                          
+a_n50_n449#                                |(no matching pin)                          
+VSUBS                                      |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists for m4[[0]] and m4 altered to match.
+Device classes m4[[0]] and m4 are equivalent.
+
+Cell m2[[0]] (0) disconnected node: a_n400_n689#
+Cell m2[[0]] (0) disconnected node: a_n520_n481#
+Cell m2[[0]] (0) disconnected node: a_400_n481#
+Cell m2[[0]] (0) disconnected node: a_n730_n853#
+Subcircuit summary:
+Circuit 1: m2[[0]]                         |Circuit 2: m2                              
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_28_n131# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_n178_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n50_n339# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_n50_n339# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n178_n131# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_28_n131# connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n388_n504# connections are no connects (1)
+    Circuit2 instance nfet_03v3:0 pin a_n388_n504# connections are tied together (0)
+
+Subcircuit pins:
+Circuit 1: m2[[0]]                         |Circuit 2: m2                              
+-------------------------------------------|-------------------------------------------
+(no pin, node is a_n178_n131#)             |a_n178_n131#                               
+(no pin, node is a_n50_n339#)              |a_n50_n339#                                
+(no pin, node is a_n388_n504#)             |a_n388_n504#                               
+(no pin, node is a_28_n131#)               |a_28_n131#                                 
+a_n400_n689#                               |(no matching pin)                          
+a_n520_n481#                               |(no matching pin)                          
+a_400_n481#                                |(no matching pin)                          
+a_n730_n853#                               |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists for m2[[0]] and m2 altered to match.
+Device classes m2[[0]] and m2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: M1$2                            |Circuit 2: M1$2                            
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: M1$2                            |Circuit 2: M1$2                            
+-------------------------------------------|-------------------------------------------
+a_n50_n689#                                |a_n50_n689#                                
+a_n178_n481#                               |a_n178_n481#                               
+a_28_n481#                                 |a_28_n481#                                 
+a_n388_n853#                               |a_n388_n853#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes M1$2 and M1$2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: neurona_lvs                     |Circuit 2: neurona_lvs                     
+-------------------------------------------|-------------------------------------------
+m8 (1)                                     |m8 (1)                                     
+cap (1)                                    |cap (1)                                    
+m4 (1)                                     |m4 (1)                                     
+m2 (1)                                     |m2 (1)                                     
+m7 (1)                                     |m7 (1)                                     
+m5 (1)                                     |m5 (1)                                     
+m3 (1)                                     |m3 (1)                                     
+Number of devices: 7                       |Number of devices: 7                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: neurona_lvs                     |Circuit 2: neurona_lvs                     
+-------------------------------------------|-------------------------------------------
+spike                                      |spike                                      
+vss                                        |vss                                        
+spike_neg                                  |spike_neg                                  
+Iin                                        |Iin                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes neurona_lvs and neurona_lvs are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm2$1                           |Circuit 2: xm2$1                           
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm2$1                           |Circuit 2: xm2$1                           
+-------------------------------------------|-------------------------------------------
+a_n1000_n339#                              |a_n1000_n339#                              
+a_n1120_n131#                              |a_n1120_n131#                              
+a_1000_n131#                               |a_1000_n131#                               
+a_n1330_n504#                              |a_n1330_n504#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm2$1 and xm2$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm5$1                           |Circuit 2: xm5$1                           
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm5$1                           |Circuit 2: xm5$1                           
+-------------------------------------------|-------------------------------------------
+a_n186_n382#                               |a_n186_n382#                               
+a_n306_n173#                               |a_n306_n173#                               
+a_186_n173#                                |a_186_n173#                                
+w_n572_n603#                               |w_n572_n603#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm5$1 and xm5$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm8$1                           |Circuit 2: xm8$1                           
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm8$1                           |Circuit 2: xm8$1                           
+-------------------------------------------|-------------------------------------------
+a_n186_n382#                               |a_n186_n382#                               
+a_n306_n173#                               |a_n306_n173#                               
+a_186_n173#                                |a_186_n173#                                
+w_n572_n603#                               |w_n572_n603#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm8$1 and xm8$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm11                            |Circuit 2: xm11                            
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm11                            |Circuit 2: xm11                            
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+w_n444_n560#                               |w_n444_n560#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm11 and xm11 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm1$1                           |Circuit 2: xm1$1                           
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm1$1                           |Circuit 2: xm1$1                           
+-------------------------------------------|-------------------------------------------
+a_n1000_n339#                              |a_n1000_n339#                              
+a_n1120_n131#                              |a_n1120_n131#                              
+a_1000_n131#                               |a_1000_n131#                               
+a_n1330_n504#                              |a_n1330_n504#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm1$1 and xm1$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm4$1                           |Circuit 2: xm4$1                           
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm4$1                           |Circuit 2: xm4$1                           
+-------------------------------------------|-------------------------------------------
+a_n50_n489#                                |a_n50_n489#                                
+a_n178_n281#                               |a_n178_n281#                               
+a_28_n281#                                 |a_28_n281#                                 
+w_n444_n709#                               |w_n444_n709#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm4$1 and xm4$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm7$1                           |Circuit 2: xm7$1                           
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm7$1                           |Circuit 2: xm7$1                           
+-------------------------------------------|-------------------------------------------
+a_n186_n382#                               |a_n186_n382#                               
+a_n306_n173#                               |a_n306_n173#                               
+a_186_n173#                                |a_186_n173#                                
+w_n572_n603#                               |w_n572_n603#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm7$1 and xm7$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm6                             |Circuit 2: xm6                             
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm6                             |Circuit 2: xm6                             
+-------------------------------------------|-------------------------------------------
+a_n186_n382#                               |a_n186_n382#                               
+a_n306_n173#                               |a_n306_n173#                               
+a_186_n173#                                |a_186_n173#                                
+w_n572_n603#                               |w_n572_n603#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm6 and xm6 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm3$1                           |Circuit 2: xm3$1                           
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm3$1                           |Circuit 2: xm3$1                           
+-------------------------------------------|-------------------------------------------
+a_n50_n489#                                |a_n50_n489#                                
+a_n178_n281#                               |a_n178_n281#                               
+a_28_n281#                                 |a_28_n281#                                 
+w_n444_n709#                               |w_n444_n709#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm3$1 and xm3$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm10                            |Circuit 2: xm10                            
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm10                            |Circuit 2: xm10                            
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+a_n388_n504#                               |a_n388_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm10 and xm10 are equivalent.
+
+Subcircuit summary:
+Circuit 1: xm9$1                           |Circuit 2: xm9$1                           
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: xm9$1                           |Circuit 2: xm9$1                           
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |a_n50_n339#                                
+a_n178_n131#                               |a_n178_n131#                               
+a_28_n131#                                 |a_28_n131#                                 
+a_n388_n504#                               |a_n388_n504#                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes xm9$1 and xm9$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: neurona_lvs$1                   |Circuit 2: neurona_lvs$1                   
+-------------------------------------------|-------------------------------------------
+m2$1 (1)                                   |m2$1 (1)                                   
+m5$1 (1)                                   |m5$1 (1)                                   
+cap$1 (1)                                  |cap$1 (1)                                  
+m8$1 (1)                                   |m8$1 (1)                                   
+m4$1 (1)                                   |m4$1 (1)                                   
+m7$1 (1)                                   |m7$1 (1)                                   
+m3$1 (1)                                   |m3$1 (1)                                   
+Number of devices: 7                       |Number of devices: 7                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: neurona_lvs$1                   |Circuit 2: neurona_lvs$1                   
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+spike                                      |spike                                      
+spike_neg                                  |spike_neg                                  
+Iin                                        |Iin                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes neurona_lvs$1 and neurona_lvs$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: Current_limit                   |Circuit 2: Current_limit                   
+-------------------------------------------|-------------------------------------------
+M1 (1)                                     |M1 (1)                                     
+M1$1 (1)                                   |M1$1 (1)                                   
+M0 (1)                                     |M0 (1)                                     
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: Current_limit                   |Circuit 2: Current_limit                   
+-------------------------------------------|-------------------------------------------
+i_SUM                                      |i_SUM                                      
+avss                                       |avss                                       
+ifwd                                       |ifwd                                       
+avdd                                       |avdd                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes Current_limit and Current_limit are equivalent.
+
+Subcircuit summary:
+Circuit 1: stdp                            |Circuit 2: stdp                            
+-------------------------------------------|-------------------------------------------
+xm5 (1)                                    |xm5 (1)                                    
+xm3 (1)                                    |xm3 (1)                                    
+xm1 (1)                                    |xm1 (1)                                    
+xmcm_chain_4 (1)                           |xmcm_chain_4 (1)                           
+cpot (1)                                   |cpot (1)                                   
+xm8 (1)                                    |xm8 (1)                                    
+xmcm_chain_2 (1)                           |xmcm_chain_2 (1)                           
+xm16 (1)                                   |xm16 (1)                                   
+xmcm_chain_0 (1)                           |xmcm_chain_0 (1)                           
+cw (1)                                     |cw (1)                                     
+xm4 (1)                                    |xm4 (1)                                    
+xm12 (1)                                   |xm12 (1)                                   
+xm2 (1)                                    |xm2 (1)                                    
+cdep (1)                                   |cdep (1)                                   
+xmcm_1 (1)                                 |xmcm_1 (1)                                 
+xm9 (1)                                    |xm9 (1)                                    
+xmcm_chain_3 (1)                           |xmcm_chain_3 (1)                           
+xm17 (1)                                   |xm17 (1)                                   
+xm7 (1)                                    |xm7 (1)                                    
+xmcm_chain_1 (1)                           |xmcm_chain_1 (1)                           
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 23                         |Number of nets: 23                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: stdp                            |Circuit 2: stdp                            
+-------------------------------------------|-------------------------------------------
+vb_itd                                     |vb_itd                                     
+avss                                       |avss                                       
+Iout                                       |Iout                                       
+vpre                                       |vpre                                       
+nvpre                                      |nvpre                                      
+vb_idep                                    |vb_idep                                    
+vpost                                      |vpost                                      
+nvpost                                     |nvpost                                     
+vb_pot                                     |vb_pot                                     
+vb_itp                                     |vb_itp                                     
+avdd                                       |avdd                                       
+vw                                         |vw                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes stdp and stdp are equivalent.
+
+Cell m3[[0]] (1) disconnected node: a_n170_n881#
+Cell m3[[0]] (1) disconnected node: a_50_n881#
+Cell m3[[0]] (1) disconnected node: w_n436_n1309#
+Cell m3[[0]] (1) disconnected node: a_n50_n1089#
+Subcircuit summary:
+Circuit 1: m3                              |Circuit 2: m3[[0]]                         
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (1)                              |pfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_28_n131# connections are tied together (0)
+    Circuit2 instance pfet_03v3:0 pin a_n178_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_n50_n339# connections are tied together (0)
+    Circuit2 instance pfet_03v3:0 pin a_n50_n339# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin a_n178_n131# connections are tied together (0)
+    Circuit2 instance pfet_03v3:0 pin a_28_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance pfet_03v3:0 pin w_n444_n560# connections are tied together (0)
+    Circuit2 instance pfet_03v3:0 pin w_n444_n560# connections are no connects (1)
+
+Subcircuit pins:
+Circuit 1: m3                              |Circuit 2: m3[[0]]                         
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |(no pin, node is a_n50_n339#)              
+a_n178_n131#                               |(no pin, node is a_n178_n131#)             
+a_28_n131#                                 |(no pin, node is a_28_n131#)               
+w_n444_n560#                               |(no pin, node is w_n444_n560#)             
+(no matching pin)                          |a_n170_n881#                               
+(no matching pin)                          |a_50_n881#                                 
+(no matching pin)                          |w_n436_n1309#                              
+(no matching pin)                          |a_n50_n1089#                               
+---------------------------------------------------------------------------------------
+Cell pin lists for m3 and m3[[0]] altered to match.
+Device classes m3 and m3[[0]] are equivalent.
+
+Cell m4[[0]] (1) disconnected node: a_n170_n241#
+Cell m4[[0]] (1) disconnected node: a_50_n241#
+Cell m4[[0]] (1) disconnected node: w_n436_n669#
+Cell m4[[0]] (1) disconnected node: a_n50_n449#
+Cell m4[[0]] (1) disconnected node: VSUBS
+Subcircuit summary:
+Circuit 1: m4                              |Circuit 2: m4[[0]]                         
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_28_n131# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_n178_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n50_n339# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_n50_n339# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n178_n131# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_28_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n388_n504# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_n388_n504# connections are no connects (1)
+
+Subcircuit pins:
+Circuit 1: m4                              |Circuit 2: m4[[0]]                         
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |(no pin, node is a_n50_n339#)              
+a_n178_n131#                               |(no pin, node is a_n178_n131#)             
+a_28_n131#                                 |(no pin, node is a_28_n131#)               
+a_n388_n504#                               |(no pin, node is a_n388_n504#)             
+(no matching pin)                          |a_n170_n241#                               
+(no matching pin)                          |a_50_n241#                                 
+(no matching pin)                          |w_n436_n669#                               
+(no matching pin)                          |a_n50_n449#                                
+(no matching pin)                          |VSUBS                                      
+---------------------------------------------------------------------------------------
+Cell pin lists for m4 and m4[[0]] altered to match.
+Device classes m4 and m4[[0]] are equivalent.
+
+Cell m2[[0]] (1) disconnected node: a_n400_n689#
+Cell m2[[0]] (1) disconnected node: a_n520_n481#
+Cell m2[[0]] (1) disconnected node: a_400_n481#
+Cell m2[[0]] (1) disconnected node: a_n730_n853#
+Subcircuit summary:
+Circuit 1: m2                              |Circuit 2: m2[[0]]                         
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (1)                              |nfet_03v3 (1)                              
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_28_n131# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_n178_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n50_n339# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_n50_n339# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n178_n131# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_28_n131# connections are no connects (1)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance nfet_03v3:0 pin a_n388_n504# connections are tied together (0)
+    Circuit2 instance nfet_03v3:0 pin a_n388_n504# connections are no connects (1)
+
+Subcircuit pins:
+Circuit 1: m2                              |Circuit 2: m2[[0]]                         
+-------------------------------------------|-------------------------------------------
+a_n50_n339#                                |(no pin, node is a_n50_n339#)              
+a_n178_n131#                               |(no pin, node is a_n178_n131#)             
+a_28_n131#                                 |(no pin, node is a_28_n131#)               
+a_n388_n504#                               |(no pin, node is a_n388_n504#)             
+(no matching pin)                          |a_n400_n689#                               
+(no matching pin)                          |a_n520_n481#                               
+(no matching pin)                          |a_400_n481#                                
+(no matching pin)                          |a_n730_n853#                               
+---------------------------------------------------------------------------------------
+Cell pin lists for m2 and m2[[0]] altered to match.
+Device classes m2 and m2[[0]] are equivalent.
+
+Subcircuit summary:
+Circuit 1: ppolyf_u_9H3LNU$1               |Circuit 2: ppolyf_u_9H3LNU$1               
+-------------------------------------------|-------------------------------------------
+ppolyf_u (1)                               |ppolyf_u (1)                               
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u_9H3LNU$1               |Circuit 2: ppolyf_u_9H3LNU$1               
+-------------------------------------------|-------------------------------------------
+a_n4000_n1102#                             |a_n4000_n1102#                             
+a_n4000_1000#                              |a_n4000_1000#                              
+w_n4216_n1318#                             |w_n4216_n1318#                             
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u_9H3LNU$1 and ppolyf_u_9H3LNU$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: diode_nd2ps_06v0_MV3SZ3$1       |Circuit 2: diode_nd2ps_06v0_MV3SZ3$1       
+-------------------------------------------|-------------------------------------------
+diode_nd2ps_06v0 (4)                       |diode_nd2ps_06v0 (4)                       
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: diode_nd2ps_06v0_MV3SZ3$1       |Circuit 2: diode_nd2ps_06v0_MV3SZ3$1       
+-------------------------------------------|-------------------------------------------
+a_2348_n1000#                              |a_2348_n1000#                              
+a_n4348_n1000#                             |a_n4348_n1000#                             
+a_n2116_n1000#                             |a_n2116_n1000#                             
+a_116_n1000#                               |a_116_n1000#                               
+a_n4500_n1152#                             |a_n4500_n1152#                             
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes diode_nd2ps_06v0_MV3SZ3$1 and diode_nd2ps_06v0_MV3SZ3$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: diode_pd2nw_06v0_5DG9HC$1       |Circuit 2: diode_pd2nw_06v0_5DG9HC$1       
+-------------------------------------------|-------------------------------------------
+diode_pd2nw_06v0 (4)                       |diode_pd2nw_06v0 (4)                       
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: diode_pd2nw_06v0_5DG9HC$1       |Circuit 2: diode_pd2nw_06v0_5DG9HC$1       
+-------------------------------------------|-------------------------------------------
+w_n4500_n1176#                             |w_n4500_n1176#                             
+a_n4324_n1000#                             |a_n4324_n1000#                             
+a_n2108_n1000#                             |a_n2108_n1000#                             
+a_108_n1000#                               |a_108_n1000#                               
+a_2324_n1000#                              |a_2324_n1000#                              
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes diode_pd2nw_06v0_5DG9HC$1 and diode_pd2nw_06v0_5DG9HC$1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: opamp_out                       |Circuit 2: opamp_out                       
+-------------------------------------------|-------------------------------------------
+opamp (2)                                  |opamp (2)                                  
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: opamp_out                       |Circuit 2: opamp_out                       
+-------------------------------------------|-------------------------------------------
+vin2_1                                     |vin2_1                                     
+vin2_2                                     |vin2_2                                     
+avdd                                       |avdd                                       
+avss                                       |avss                                       
+vout_1                                     |vout_1                                     
+vout_2                                     |vout_2                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes opamp_out and opamp_out are equivalent.
+
+Cell current_mirror (0) disconnected node: B
+Cell current_mirror (0) disconnected node: avdd
+Cell current_mirror (1) disconnected node: B
+Cell current_mirror (1) disconnected node: avdd
+Subcircuit summary:
+Circuit 1: current_mirror                  |Circuit 2: current_mirror                  
+-------------------------------------------|-------------------------------------------
+M1$2 (1)                                   |M1$2 (1)                                   
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: current_mirror                  |Circuit 2: current_mirror                  
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+avss                                       |avss                                       
+B                                          |B                                          
+avdd                                       |avdd                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes current_mirror and current_mirror are equivalent.
+
+Subcircuit summary:
+Circuit 1: layer_input                     |Circuit 2: layer_input                     
+-------------------------------------------|-------------------------------------------
+neurona_lvs (4)                            |neurona_lvs (4)                            
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: layer_input                     |Circuit 2: layer_input                     
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+nvout_3                                    |nvout_3                                    
+nvout_2                                    |nvout_2                                    
+nvout_1                                    |nvout_1                                    
+nvout_4                                    |nvout_4                                    
+Iext3                                      |Iext3                                      
+Iext2                                      |Iext2                                      
+Iext1                                      |Iext1                                      
+Iext4                                      |Iext4                                      
+vout_3                                     |vout_3                                     
+vout_2                                     |vout_2                                     
+vout_1                                     |vout_1                                     
+vout_4                                     |vout_4                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes layer_input and layer_input are equivalent.
+
+Subcircuit summary:
+Circuit 1: encoder                         |Circuit 2: encoder                         
+-------------------------------------------|-------------------------------------------
+xm2$1 (1)                                  |xm2$1 (1)                                  
+xm5$1 (1)                                  |xm5$1 (1)                                  
+xm8$1 (1)                                  |xm8$1 (1)                                  
+xm11 (1)                                   |xm11 (1)                                   
+xm1$1 (1)                                  |xm1$1 (1)                                  
+xm4$1 (1)                                  |xm4$1 (1)                                  
+xm7$1 (1)                                  |xm7$1 (1)                                  
+xm6 (1)                                    |xm6 (1)                                    
+xm3$1 (1)                                  |xm3$1 (1)                                  
+xm10 (1)                                   |xm10 (1)                                   
+xm9$1 (1)                                  |xm9$1 (1)                                  
+Number of devices: 11                      |Number of devices: 11                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: encoder                         |Circuit 2: encoder                         
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+Vin_neg                                    |Vin_neg                                    
+Iex_2_i                                    |Iex_2_i                                    
+Iex_1_i                                    |Iex_1_i                                    
+Vin                                        |Vin                                        
+Iex_3_i                                    |Iex_3_i                                    
+Iex_4_i                                    |Iex_4_i                                    
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes encoder and encoder are equivalent.
+
+Subcircuit summary:
+Circuit 1: layer_output                    |Circuit 2: layer_output                    
+-------------------------------------------|-------------------------------------------
+neurona_lvs$1 (2)                          |neurona_lvs$1 (2)                          
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: layer_output                    |Circuit 2: layer_output                    
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+Iext1                                      |Iext1                                      
+Iext2                                      |Iext2                                      
+nvout_1                                    |nvout_1                                    
+nvout_2                                    |nvout_2                                    
+vout_1                                     |vout_1                                     
+vout_2                                     |vout_2                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes layer_output and layer_output are equivalent.
+
+Subcircuit summary:
+Circuit 1: stdp_4x2                        |Circuit 2: stdp_4x2                        
+-------------------------------------------|-------------------------------------------
+Current_limit (2)                          |Current_limit (2)                          
+stdp (8)                                   |stdp (8)                                   
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 28                         |Number of nets: 28                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: stdp_4x2                        |Circuit 2: stdp_4x2                        
+-------------------------------------------|-------------------------------------------
+B                                          |B                                          
+A                                          |A                                          
+nvpost2                                    |nvpost2                                    
+nvpost1                                    |nvpost1                                    
+vpost2                                     |vpost2                                     
+vpost1                                     |vpost1                                     
+nvpre3                                     |nvpre3                                     
+nvpre1                                     |nvpre1                                     
+nvpre2                                     |nvpre2                                     
+nvpre4                                     |nvpre4                                     
+vpre3                                      |vpre3                                      
+vpre1                                      |vpre1                                      
+vpre2                                      |vpre2                                      
+vpre4                                      |vpre4                                      
+ifwd1                                      |ifwd1                                      
+ifwd2                                      |ifwd2                                      
+vw42                                       |vw42                                       
+vw11                                       |vw11                                       
+avdd                                       |avdd                                       
+avss                                       |avss                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes stdp_4x2 and stdp_4x2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: io_secondary_ESD                |Circuit 2: io_secondary_ESD                
+-------------------------------------------|-------------------------------------------
+ppolyf_u_9H3LNU$1 (1)                      |ppolyf_u_9H3LNU$1 (1)                      
+diode_nd2ps_06v0_MV3SZ3$1 (1)              |diode_nd2ps_06v0_MV3SZ3$1 (1)              
+diode_pd2nw_06v0_5DG9HC$1 (1)              |diode_pd2nw_06v0_5DG9HC$1 (1)              
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: io_secondary_ESD                |Circuit 2: io_secondary_ESD                
+-------------------------------------------|-------------------------------------------
+AVDD                                       |AVDD                                       
+ToGate                                     |ToGate                                     
+ToPad                                      |ToPad                                      
+AVSS                                       |AVSS                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes io_secondary_ESD and io_secondary_ESD are equivalent.
+
+Subcircuit summary:
+Circuit 1: D14_topcell                     |Circuit 2: D14_topcell                     
+-------------------------------------------|-------------------------------------------
+opamp_out (1)                              |opamp_out (1)                              
+current_mirror (1)                         |current_mirror (1)                         
+layer_input (1)                            |layer_input (1)                            
+encoder (1)                                |encoder (1)                                
+layer_output (1)                           |layer_output (1)                           
+stdp_4x2 (1)                               |stdp_4x2 (1)                               
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 28                         |Number of nets: 28                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: D14_topcell                     |Circuit 2: D14_topcell                     
+-------------------------------------------|-------------------------------------------
+avdd                                       |avdd                                       
+avss                                       |avss                                       
+vout_1                                     |vout_1                                     
+vout_2                                     |vout_2                                     
+Vin                                        |Vin                                        
+Vin_neg                                    |Vin_neg                                    
+vpre1                                      |vpre1                                      
+vpre2                                      |vpre2                                      
+vpost1                                     |vpost1                                     
+vpost2                                     |vpost2                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes D14_topcell and D14_topcell are equivalent.
+
+Cell D14 (0) disconnected node: vpost2
+Cell D14 (1) disconnected node: vpost2
+Subcircuit summary:
+Circuit 1: D14                             |Circuit 2: D14                             
+-------------------------------------------|-------------------------------------------
+io_secondary_ESD (9)                       |io_secondary_ESD (9)                       
+D14_topcell (1)                            |D14_topcell (1)                            
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 20                         |Number of nets: 20                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: D14                             |Circuit 2: D14                             
+-------------------------------------------|-------------------------------------------
+avdd                                       |avdd                                       
+avss                                       |avss                                       
+dummy_2                                    |dummy_2                                    
+vout_1                                     |vout_1                                     
+vpost1                                     |vpost1                                     
+Vin                                        |Vin                                        
+Vin_neg                                    |Vin_neg                                    
+vout_2                                     |vout_2                                     
+vpre1                                      |vpre1                                      
+dummy_1                                    |dummy_1                                    
+vpre2                                      |vpre2                                      
+vpost2                                     |vpost2                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes D14 and D14 are equivalent.
+
+Final result: Circuits match uniquely.
+.
+
+The following cells had property errors:
+ {M1[[0]]}
+ {M1$1[[0]]}
+ M1
+ {M1$1}
+ {m3[[0]]}
+ {m4[[0]]}
+ {m2[[0]]}
+ m3
+ m4
+ m2
