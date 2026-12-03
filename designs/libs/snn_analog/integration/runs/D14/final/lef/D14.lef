@@ -1,0 +1,234 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO D14
+  CLASS BLOCK ;
+  FOREIGN D14 ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 605.000 BY 605.000 ;
+  PIN Vin
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 115.340 1.000 159.660 ;
+    END
+  END Vin
+  PIN Vin_neg
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 215.340 1.000 259.660 ;
+    END
+  END Vin_neg
+  PIN avdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal2 ;
+        RECT 531.360 604.000 540.860 605.000 ;
+    END
+  END avdd
+  PIN avdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal2 ;
+        RECT 543.760 604.000 554.010 605.000 ;
+    END
+  END avdd
+  PIN avdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal2 ;
+        RECT 555.610 604.000 565.860 605.000 ;
+    END
+  END avdd
+  PIN avdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal2 ;
+        RECT 569.140 604.000 579.390 605.000 ;
+    END
+  END avdd
+  PIN avdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal2 ;
+        RECT 580.990 604.000 591.240 605.000 ;
+    END
+  END avdd
+  PIN avdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal2 ;
+        RECT 594.140 604.000 603.640 605.000 ;
+    END
+  END avdd
+  PIN avss
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 1.360 1.000 10.860 ;
+    END
+  END avss
+  PIN avss
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 13.760 1.000 24.010 ;
+    END
+  END avss
+  PIN avss
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 25.610 1.000 35.860 ;
+    END
+  END avss
+  PIN avss
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 39.140 1.000 49.390 ;
+    END
+  END avss
+  PIN avss
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 50.990 1.000 61.240 ;
+    END
+  END avss
+  PIN avss
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 64.140 1.000 73.640 ;
+    END
+  END avss
+  PIN dummy_1
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 345.340 604.000 389.660 605.000 ;
+    END
+  END dummy_1
+  PIN dummy_2
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 445.340 604.000 489.660 605.000 ;
+    END
+  END dummy_2
+  PIN vout_1
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 145.340 604.000 189.660 605.000 ;
+    END
+  END vout_1
+  PIN vout_2
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 245.340 604.000 289.660 605.000 ;
+    END
+  END vout_2
+  PIN vpost1
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 515.340 1.000 559.660 ;
+    END
+  END vpost1
+  PIN vpost2
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 45.340 604.000 89.660 605.000 ;
+    END
+  END vpost2
+  PIN vpre1
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 315.340 1.000 359.660 ;
+    END
+  END vpre1
+  PIN vpre2
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 0.000 415.340 1.000 459.660 ;
+    END
+  END vpre2
+  OBS
+      LAYER Nwell ;
+        RECT 18.210 88.300 524.810 586.790 ;
+      LAYER Metal1 ;
+        RECT 16.435 65.380 563.200 588.565 ;
+      LAYER Metal2 ;
+        RECT 1.000 603.700 45.040 604.000 ;
+        RECT 89.960 603.700 145.040 604.000 ;
+        RECT 189.960 603.700 245.040 604.000 ;
+        RECT 289.960 603.700 345.040 604.000 ;
+        RECT 389.960 603.700 445.040 604.000 ;
+        RECT 489.960 603.700 531.060 604.000 ;
+        RECT 541.160 603.700 543.460 604.000 ;
+        RECT 554.310 603.700 555.310 604.000 ;
+        RECT 566.160 603.700 568.840 604.000 ;
+        RECT 579.690 603.700 580.690 604.000 ;
+        RECT 591.540 603.700 593.840 604.000 ;
+        RECT 1.000 559.960 603.640 603.700 ;
+        RECT 1.300 515.040 603.640 559.960 ;
+        RECT 1.000 459.960 603.640 515.040 ;
+        RECT 1.300 415.040 603.640 459.960 ;
+        RECT 1.000 359.960 603.640 415.040 ;
+        RECT 1.300 315.040 603.640 359.960 ;
+        RECT 1.000 259.960 603.640 315.040 ;
+        RECT 1.300 215.040 603.640 259.960 ;
+        RECT 1.000 159.960 603.640 215.040 ;
+        RECT 1.300 115.040 603.640 159.960 ;
+        RECT 1.000 73.940 603.640 115.040 ;
+        RECT 1.300 63.840 603.640 73.940 ;
+        RECT 1.000 61.540 603.640 63.840 ;
+        RECT 1.300 50.690 603.640 61.540 ;
+        RECT 1.000 49.690 603.640 50.690 ;
+        RECT 1.300 38.840 603.640 49.690 ;
+        RECT 1.000 36.160 603.640 38.840 ;
+        RECT 1.300 25.310 603.640 36.160 ;
+        RECT 1.000 24.310 603.640 25.310 ;
+        RECT 1.300 13.460 603.640 24.310 ;
+        RECT 1.000 11.160 603.640 13.460 ;
+        RECT 1.300 1.360 603.640 11.160 ;
+      LAYER Metal3 ;
+        RECT 0.000 1.360 603.640 605.000 ;
+      LAYER Metal4 ;
+        RECT 9.000 0.000 585.000 603.680 ;
+      LAYER Metal5 ;
+        RECT 0.000 9.000 585.000 585.000 ;
+  END
+END D14
+END LIBRARY
+

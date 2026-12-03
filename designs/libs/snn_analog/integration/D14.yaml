@@ -1,0 +1,264 @@
+meta:
+  version: 3
+  flow: Classic
+#  substituting_steps:
+#    OpenROAD.IRDropReport: null
+
+DESIGN_NAME: D14
+
+# --- RTL del top ---
+VERILOG_FILES:
+  - dir::D14.v
+  - dir::connectors/avss_conn.v
+  - dir::connectors/avdd_conn.v
+  - dir::connectors/io_secondary_ESD.v
+
+
+
+# --- Parámetros de Floorplaning (Alineados a rejilla 7T GF180MCU) ---
+FP_SIZING: absolute
+DIE_AREA: [0, 0, 605, 605] 
+CORE_AREA: [0, 0, 605, 605]   # no core ring: the grid reaches the DEF power pins through the bridges
+# D14_D.route.def = D14_D.def (official, unchanged) with each 8-stripe signal pin merged
+# into one rectangle over the same stripes: OpenROAD routing rejects multi-shape pins
+# (DRT-0302). The routed GDS still covers every official stripe.
+FP_DEF_TEMPLATE: dir::D14_D_V2.def
+FP_TEMPLATE_COPY_POWER_PINS: true
+# LibreLane 3.0.2 strict mode always fails on avdd/avss when copying power pins.
+FP_TEMPLATE_MATCH_MODE: permissive
+
+VDD_NETS:
+  - avdd
+GND_NETS:
+  - avss
+
+PAD_LIBS: {} #para ignorar los pads de la librería de pads del PDK y usar los pads de la macro, se necesita ignoras las librerias de 5V0
+
+
+#FP_DEF_TEMPLATE: dir::D14_D.def
+##FP_TEMPLATE_COPY_POWER_PINS: true
+#FP_TEMPLATE_MATCH_MODE: permissive
+
+# --- Manejo de Verificaciones para Diseños Analógicos / Macros ---
+ERROR_ON_LINTER_ERRORS: false
+ERROR_ON_LINTER_WARNINGS: false
+ERROR_ON_UNMAPPED_CELLS: false
+ERROR_ON_SYNTH_CHECKS: false
+ERROR_ON_NL_ASSIGN_STATEMENTS: false
+ERROR_ON_DISCONNECTED_PINS: false ######
+
+# ---- FLAGS PDN
+
+PDN_ENABLE_RAILS: false
+PDN_ENABLE_PINS: false
+PDN_CFG: dir::pdn_cfg.tcl
+PDN_MULTILAYER: true
+PDN_VWIDTH: 2
+PDN_HWIDTH: 2
+PDN_VSPACING: 2
+PDN_HSPACING: 2
+PDN_VPITCH: 30
+PDN_HPITCH: 30
+# avdd straps at x = 10 + 60k, avss at x = 14 + 60k: x = 14 crosses avss_conn
+# (x 0..30) and x = 370 crosses avdd_conn (x 331..404). Keep these values.
+PDN_CORE_RING: false
+PDN_CORE_RING_VWIDTH: 1.5
+PDN_CORE_RING_HWIDTH: 1.5
+PDN_CORE_RING_VSPACING: 1.5
+PDN_CORE_RING_HSPACING: 1.5
+PDN_VOFFSET: 10 
+PDN_HOFFSET: 10
+
+SYNTH_KEEP_HIERARCHY_MODULES: 
+   - avss_conn
+   - avdd_conn
+   - io_secondary_ESD
+# The bridges are tied to avss/avdd in pdn_cfg.tcl, not in RTL (on purpose).
+IGNORE_DISCONNECTED_MODULES: [avss_conn, avdd_conn, io_secondary_ESD]
+FP_MACRO_HORIZONTAL_HALO: 5
+FP_MACRO_VERTICAL_HALO: 5
+  # - stdp_4x2
+  # - current_mirror
+  # - layer_output
+ 
+
+MACROS:
+  D14_topcell:
+    gds:
+      - dir::../snn_analog/runs/test/D14_topcell/gds/D14_topcell.gds
+    lef:
+      - dir::../snn_analog/runs/test/D14_topcell/lef/D14_topcell.lef
+    vh:
+      - dir::../snn_analog/runs/test/D14_topcell/vh/D14_topcell.vh
+    nl:
+      - dir::../snn_analog/runs/test/D14_topcell/nl/D14_topcell.nl.v
+    pnl:
+      - dir::../snn_analog/runs/test/D14_topcell/pnl/D14_topcell.pnl.v
+    spice:
+      - dir::../snn_analog/runs/test/D14_topcell/spice/D14_topcell.spice
+    sdf:
+      max_ff_n40C_5v50:
+        - dir::../snn_analog/runs/test/D14_topcell/sdf/max_ff_n40C_5v50/D14_topcell__max_ff_n40C_5v50.sdf
+      max_ss_125C_4v50:
+        - dir::../snn_analog/runs/test/D14_topcell/sdf/max_ss_125C_4v50/D14_topcell__max_ss_125C_4v50.sdf
+      max_tt_025C_5v00:
+        - dir::../snn_analog/runs/test/D14_topcell/sdf/max_tt_025C_5v00/D14_topcell__max_tt_025C_5v00.sdf
+      min_ff_n40C_5v50:
+        - dir::../snn_analog/runs/test/D14_topcell/sdf/min_ff_n40C_5v50/D14_topcell__min_ff_n40C_5v50.sdf
+      min_ss_125C_4v50:
+        - dir::../snn_analog/runs/test/D14_topcell/sdf/min_ss_125C_4v50/D14_topcell__min_ss_125C_4v50.sdf
+      min_tt_025C_5v00:
+        - dir::../snn_analog/runs/test/D14_topcell/sdf/min_tt_025C_5v00/D14_topcell__min_tt_025C_5v00.sdf
+      nom_ff_n40C_5v50:
+        - dir::../snn_analog/runs/test/D14_topcell/sdf/nom_ff_n40C_5v50/D14_topcell__nom_ff_n40C_5v50.sdf
+      nom_ss_125C_4v50:
+        - dir::../snn_analog/runs/test/D14_topcell/sdf/nom_ss_125C_4v50/D14_topcell__nom_ss_125C_4v50.sdf
+      nom_tt_025C_5v00:
+        - dir::../snn_analog/runs/test/D14_topcell/sdf/nom_tt_025C_5v00/D14_topcell__nom_tt_025C_5v00.sdf
+    lib:
+      max_ff_n40C_5v50:
+        - dir::../snn_analog/runs/test/D14_topcell/lib/max_ff_n40C_5v50/D14_topcell__max_ff_n40C_5v50.lib
+      max_ss_125C_4v50:
+        - dir::../snn_analog/runs/test/D14_topcell/lib/max_ss_125C_4v50/D14_topcell__max_ss_125C_4v50.lib
+      max_tt_025C_5v00:
+        - dir::../snn_analog/runs/test/D14_topcell/lib/max_tt_025C_5v00/D14_topcell__max_tt_025C_5v00.lib
+      min_ff_n40C_5v50:
+        - dir::../snn_analog/runs/test/D14_topcell/lib/min_ff_n40C_5v50/D14_topcell__min_ff_n40C_5v50.lib
+      min_ss_125C_4v50:
+        - dir::../snn_analog/runs/test/D14_topcell/lib/min_ss_125C_4v50/D14_topcell__min_ss_125C_4v50.lib
+      min_tt_025C_5v00:
+        - dir::../snn_analog/runs/test/D14_topcell/lib/min_tt_025C_5v00/D14_topcell__min_tt_025C_5v00.lib
+      nom_ff_n40C_5v50:
+        - dir::../snn_analog/runs/test/D14_topcell/lib/nom_ff_n40C_5v50/D14_topcell__nom_ff_n40C_5v50.lib
+      nom_ss_125C_4v50:
+        - dir::../snn_analog/runs/test/D14_topcell/lib/nom_ss_125C_4v50/D14_topcell__nom_ss_125C_4v50.lib
+      nom_tt_025C_5v00:
+        - dir::../snn_analog/runs/test/D14_topcell/lib/nom_tt_025C_5v00/D14_topcell__nom_tt_025C_5v00.lib
+    spef:
+      max:
+        - dir::../snn_analog/runs/test/D14_topcell/spef/max/D14_topcell.max.spef
+      min:
+        - dir::../snn_analog/runs/test/D14_topcell/spef/min/D14_topcell.min.spef
+      nom:
+        - dir::../snn_analog/runs/test/D14_topcell/spef/nom/D14_topcell.nom.spef
+    instances:
+      D14_topcell_u:
+        location: [160, 50]
+        orientation: N
+
+# Conexión directa de alimentación a los pines y rieles de cada macro
+  avss_conn:
+    gds: [dir::connectors/avss_conn.gds]
+    lef: [dir::connectors/avss_conn.lef]
+    instances:
+      u_avss_conn:
+        location: [0, 0]
+        orientation: N
+  avdd_conn:
+    gds: [dir::connectors/avdd_conn.gds]
+    lef: [dir::connectors/avdd_conn.lef]
+    instances:
+      u_avdd_conn:
+        location: [530.96, 575.12]
+        orientation: N
+        
+  io_secondary_ESD:
+    gds: [dir::connectors/io_secondary_ESD.gds]
+    lef: [dir::connectors/io_secondary_ESD.lef]
+    instances:
+      u_esd_dummy_1:
+        location: [320.150, 513.275]
+        orientation: S
+        
+      u_esd_dummy_2:
+        location: [420.150, 513.275]
+        orientation: S  
+             
+      u_esd_vout_2:
+        location: [220.150, 513.275]
+        orientation: S  
+      
+      u_esd_vout_1:
+        location: [120.150, 513.275]
+        orientation: S  
+        
+      u_esd_Vin:
+        location: [0.995, 90.150]
+        orientation: E
+
+      u_esd_Vin_neg:
+        location: [0.995, 190.150]
+        orientation: E
+
+      u_esd_vpre1:
+        location: [0.995, 290.150]
+        orientation: E
+
+      u_esd_vpre2:
+        location: [0.995, 390.150]
+        orientation: E
+
+      u_esd_vpost1:
+        location: [0.995, 490.150]
+        orientation: E 
+        
+        
+PDN_MACRO_CONNECTIONS:
+  - "D14_topcell_u avdd avss avdd avss"   # last two = pin names inside D14_topcell
+  - "u_esd_dummy_1 avdd avss AVDD AVSS"
+  - "u_esd_dummy_2 avdd avss AVDD AVSS"
+  - "u_esd_vout_2 avdd avss AVDD AVSS"
+  - "u_esd_vout_1 avdd avss AVDD AVSS"
+  - "u_esd_Vin avdd avss AVDD AVSS"
+  - "u_esd_Vin_neg avdd avss AVDD AVSS"
+  - "u_esd_vpre1 avdd avss AVDD AVSS"
+  - "u_esd_vpre2 avdd avss AVDD AVSS"
+  - "u_esd_vpost1 avdd avss AVDD AVSS"
+
+# --- Blackbox & Analog Optimization (Valid LibreLane Flags) ---
+PL_TIMING_DRIVEN: false            # Disables OpenROAD timing-driven placement
+RUN_POST_GPL_DESIGN_REPAIR: false
+RUN_REPAIR_DESIGN: false
+RUN_CTS: false
+RUN_POST_CTS_RESIZER_TIMING: false
+RUN_POST_GRT_RESIZER_TIMING: false
+RUN_HEURISTIC_DIODE_INSERTION: false
+RUN_FILL_INSERTION: false
+RUN_TAP_ENDCAP_INSERTION: false
+ERROR_ON_PDN_VIOLATIONS: true
+
+# --- Routing (GF180MCU) ---
+PRIMARY_GDSII_STREAMOUT_TOOL: klayout
+MAGIC_ZEROIZE_ORIGIN: false
+ERROR_ON_MAGIC_DRC: false
+KLAYOUT_FILLER_OPTIONS:
+  Metal2_ignore_active: true
+MAGIC_EXT_UNIQUE: notopports
+
+
+RT_MIN_LAYER: Metal2   # Metal3-only access shorts vpost1/vpost2 against the macro (DRT shorts at y=110.1)
+RT_MAX_LAYER: Metal5
+ROUTING_CORES: 12
+
+NON_DEFAULT_RULES:
+  ndr_safe_spacing:
+    width:
+      - Metal3
+      - "0.28"
+    spacing:
+      - Metal3
+      - "1"
+
+DRT_ASSIGN_NDR:
+  ".*": ndr_safe_spacing
+
+RUN_ANTENNA_REPAIR: true
+
+GRT_ANTENNA_REPAIR_ITERS: 10
+GRT_ANTENNA_REPAIR_MARGIN: 10
+
+GRT_ANTENNA_REPAIR_JUMPER_ONLY: true
+GRT_ANTENNA_REPAIR_DIODE_ONLY: false
+DRT_ANTENNA_REPAIR_JUMPER_ONLY: true
+DRT_ANTENNA_REPAIR_DIODE_ONLY: false
+
