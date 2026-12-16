@@ -9,7 +9,7 @@ T {A current mirror is added to provide the voltage biases
 needed for internal nodes in  the stdp array. 
 
 } 370 530 0 0 0.2 0.2 {}
-T {4 presynaptic neurons} -290 -460 0 0 0.4 0.4 {}
+T {4 presynaptic neurons} -360 -370 0 0 0.4 0.4 {}
 T {two post synaptic neurons} 520 -270 0 0 0.4 0.4 {}
 T {An input signal for testing purposes 
 and its complement signal, to be processed 
@@ -101,12 +101,12 @@ N 570 170 570 260 {lab=vout_1}
 N 570 260 590 260 {lab=vout_1}
 N 790 280 810 280 {lab=vout_1}
 N 900 300 940 300 {lab=vw42}
-N 910 260 940 260 {lab=vin2_1}
-N 910 170 910 260 {lab=vin2_1}
-N 910 170 1100 170 {lab=vin2_1}
-N 1100 170 1100 280 {lab=vin2_1}
-N 1070 280 1100 280 {lab=vin2_1}
-N 1100 280 1140 280 {lab=vin2_1}
+N 910 260 940 260 {lab=vout_2}
+N 910 170 910 260 {lab=vout_2}
+N 910 170 1100 170 {lab=vout_2}
+N 1100 170 1100 280 {lab=vout_2}
+N 1070 280 1100 280 {lab=vout_2}
+N 1100 280 1140 280 {lab=vout_2}
 C {stdp/stdp_4x2_lvs.sym} 240 50 0 0 {name=x1}
 C {encoder/encoder.sym} -740 55 0 0 {name=x8}
 C {lab_pin.sym} -740 -15 0 0 {name=p23 lab=avdd}
