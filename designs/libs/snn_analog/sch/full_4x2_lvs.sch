@@ -92,6 +92,21 @@ N 440 100 440 155 {lab=nvpost2}
 N 440 155 805 155 {lab=nvpost2}
 N 770 60 810 60 {lab=vpost1}
 N 770 80 820 80 {lab=nvpost1}
+N 590 260 630 260 {lab=vout_1}
+N 760 280 790 280 {lab=vout_1}
+N 590 300 630 300 {lab=vw11}
+N 790 170 790 280 {lab=vout_1}
+N 570 170 790 170 {lab=vout_1}
+N 570 170 570 260 {lab=vout_1}
+N 570 260 590 260 {lab=vout_1}
+N 790 280 810 280 {lab=vout_1}
+N 900 300 940 300 {lab=vw42}
+N 910 260 940 260 {lab=vin2_1}
+N 910 170 910 260 {lab=vin2_1}
+N 910 170 1100 170 {lab=vin2_1}
+N 1100 170 1100 280 {lab=vin2_1}
+N 1070 280 1100 280 {lab=vin2_1}
+N 1100 280 1140 280 {lab=vin2_1}
 C {stdp/stdp_4x2_lvs.sym} 240 50 0 0 {name=x1}
 C {encoder/encoder.sym} -740 55 0 0 {name=x8}
 C {lab_pin.sym} -740 -15 0 0 {name=p23 lab=avdd}
@@ -137,3 +152,13 @@ C {opin.sym} -515 -160 0 0 {name=p37 lab=vw11}
 C {opin.sym} -515 -120 0 0 {name=p38 lab=vw42}
 C {lab_pin.sym} 390 40 0 1 {name=p39 lab=vw11}
 C {lab_pin.sym} 390 60 0 1 {name=p40 lab=vw42}
+C {opamp/opamp.sym} 740 350 0 0 {name=x3}
+C {opamp/opamp.sym} 1050 350 0 0 {name=x4}
+C {lab_pin.sym} 590 300 0 0 {name=p41 lab=vw11}
+C {lab_pin.sym} 690 230 3 1 {name=p42 lab=avdd}
+C {lab_pin.sym} 690 330 1 1 {name=p43 lab=avss}
+C {lab_pin.sym} 1000 230 3 1 {name=p44 lab=avdd}
+C {lab_pin.sym} 1000 330 1 1 {name=p45 lab=avss}
+C {lab_pin.sym} 900 300 0 0 {name=p46 lab=vw42}
+C {lab_pin.sym} 810 280 3 0 {name=p47 lab=vout_1}
+C {lab_pin.sym} 1140 280 3 0 {name=p48 lab=vout_2}
