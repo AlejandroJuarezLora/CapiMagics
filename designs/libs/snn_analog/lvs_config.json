@@ -21,10 +21,10 @@
 		""
 	],
 	"LVS_SPICE_FILES": [
-		"$UPRJ_ROOT/designs/libs/snn_analog/integration/runs/D14/final/gds/D14.spice"
+		"$UPRJ_ROOT/designs/libs/snn_analog/sch/D14_topcell_xschem_gen.spice"
 	],
 	"LVS_VERILOG_FILES": [
-		""
+		"$UPRJ_ROOT/designs/libs/snn_analog/integration/D14.v"
 	],
 	"LAYOUT_FILE": "$UPRJ_ROOT/designs/libs/snn_analog/integration/runs/D14/final/gds/D14.gds"
 }

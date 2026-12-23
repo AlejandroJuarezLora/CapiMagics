@@ -92,13 +92,12 @@ N 440 100 440 155 {lab=nvpost2}
 N 440 155 805 155 {lab=nvpost2}
 N 770 60 810 60 {lab=vpost1}
 N 770 80 820 80 {lab=nvpost1}
-N 590 260 630 260 {lab=vout_1}
 N 760 280 790 280 {lab=vout_1}
 N 590 300 630 300 {lab=vw11}
 N 790 170 790 280 {lab=vout_1}
 N 570 170 790 170 {lab=vout_1}
 N 570 170 570 260 {lab=vout_1}
-N 570 260 590 260 {lab=vout_1}
+N 570 260 630 260 {lab=vout_1}
 N 790 280 810 280 {lab=vout_1}
 N 900 300 940 300 {lab=vw42}
 N 910 260 940 260 {lab=vout_2}
@@ -148,8 +147,8 @@ C {opin.sym} -515 -230 0 0 {name=p33 lab=vpre1}
 C {opin.sym} -515 -190 0 0 {name=p34 lab=vpre2}
 C {opin.sym} -515 -90 0 0 {name=p35 lab=vpost1}
 C {opin.sym} -515 -60 0 0 {name=p36 lab=vpost2}
-C {opin.sym} -515 -160 0 0 {name=p37 lab=vw11}
-C {opin.sym} -515 -120 0 0 {name=p38 lab=vw42}
+C {opin.sym} -515 -160 0 0 {name=p37 lab=vout_1}
+C {opin.sym} -515 -120 0 0 {name=p38 lab=vout_2}
 C {lab_pin.sym} 390 40 0 1 {name=p39 lab=vw11}
 C {lab_pin.sym} 390 60 0 1 {name=p40 lab=vw42}
 C {opamp/opamp.sym} 740 350 0 0 {name=x3}
